@@ -1,0 +1,48 @@
+import subprocess, sys
+U='/root/.claude/uploads/f30df969-ab4c-5e54-a8aa-f90f210ef1c9/'
+CL={'box':U+'e3a87efb-VID-20261203-WA0155.mp4','gold':U+'64d02465-VID-20261203-WA0151.mp4',
+    'oval':U+'bf85caa0-VID-20261203-WA0153.mp4','pearl':U+'48940c18-VID-20261203-WA0154.mp4'}
+START={'box':0.2,'gold':1.5,'oval':2.0,'pearl':0.8}
+TOPY={'box':250,'gold':230,'oval':1500,'pearl':210}   # where text sits for each clip
+SB='/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf'; SS='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+G='0xF5D27A'
+def txt(s,a,b,y,size,col,font=SB):
+    s=s.replace("'","’").replace(':','\\:')
+    return (f"drawtext=fontfile={font}:text='{s}':x=(w-text_w)/2:y={y}:fontsize={size}:fontcolor={col}:borderw=4:"
+            f"bordercolor=black@0.85:shadowx=3:shadowy=3:shadowcolor=black@0.6:"
+            f"alpha='if(lt(t,{a}),0,if(lt(t,{a}+0.3),(t-{a})/0.3,if(lt(t,{b}-0.2),1,if(lt(t,{b}),({b}-t)/0.2,0))))'")
+def build(order, lines, hookbox, out):
+    # order: 4 clip names; lines: 4 (line1,size1,line2,size2); hook gets highlighted band
+    durs=[3.3,4.8,4.8,4.3]; offs=[0,3.0,7.5,12.0]; ends=[3.05,7.55,12.05,16.05]
+    inp=[]; f=[]
+    for i,c in enumerate(order):
+        inp+=['-i',CL[c]]; s=START[c]; d=durs[i]
+        f.append(f"[{i}:v]trim={s}:{s+d},setpts=PTS-STARTPTS,fps=30,scale=1080:1920,scale=w='trunc(1080*(1+0.06*t/{d})/2)*2':h=-2:eval=frame,crop=1080:1920,eq=saturation=1.18:contrast=1.06:brightness=0.01,setsar=1,format=yuv420p[s{i}]")
+    inp+=['-i',CL['box']]
+    f.append(f"[4:v]trim=6.0:10.0,setpts=PTS-STARTPTS,fps=30,scale=1080:1920,scale=w='trunc(1080*(1+0.06*t/4)/2)*2':h=-2:eval=frame,crop=1080:1920,eq=saturation=1.18:contrast=1.06:brightness=0.01,setsar=1,format=yuv420p[s4]")
+    inp+=['-i','nasheed.wav']
+    tr=['fadewhite','slideleft','fadewhite','circleopen']
+    chain="[s0][s1]xfade=transition=fadewhite:duration=0.3:offset=3.0[x1];[x1][s2]xfade=transition=slideleft:duration=0.3:offset=7.5[x2];[x2][s3]xfade=transition=fadewhite:duration=0.3:offset=12.0[x3];[x3][s4]xfade=transition=circleopen:duration=0.3:offset=16.0,vignette=PI/5"
+    dt=[f"drawbox=x=0:y=ih-14:w='iw*t/20':h=14:color={G}@0.95:t=fill"]
+    for i,(l1,z1,l2,z2) in enumerate(lines):
+        y=TOPY[order[i]]; a=offs[i]+(0.15 if i==0 else 0.3); b=ends[i]
+        if i==0 and hookbox:  # dark band behind hook for readability
+            dt.append(f"drawbox=x=0:y={y-40}:w=iw:h={z1+z2+110}:color=black@0.45:t=fill:enable='lt(t,3.05)'")
+        dt.append(txt(l1,a,b,y,z1,'white')); dt.append(txt(l2,a+0.2,b,y+z1+20,z2,G))
+    dt+= [txt('PERFECT FOR',16.3,20,1420,66,'white'), txt('EID  |  WEDDINGS  |  GIFTS',16.5,20,1510,62,G),
+          f"drawbox=x=110:y=1640:w=860:h=130:color={G}@0.95:t=fill:enable='gte(t,17.0)'",
+          f"drawtext=fontfile={SS}:text='ORDER NOW - DM US':x=(w-text_w)/2:y=1640+(130-text_h)/2:fontsize=60:fontcolor=black:enable='gte(t,17.0)'"]
+    fc=';'.join(f)+';'+chain+','+','.join(dt)+'[v];[5:a]atrim=0:20,afade=t=out:st=19:d=1[a]'
+    cmd=['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc,'-map','[v]','-map','[a]','-t','20','-c:v','libx264','-preset','medium','-crf','21',
+         '-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',out]
+    subprocess.run(cmd,check=True)
+mid={'gold':('Handcrafted',80,'ALLAH PENDANTS',92),'oval':('Every stone sparkles',74,'with faith',84),
+     'pearl':('Elegant Islamic Designs',66,'Gold Finish & Pearl Drop',58),'box':('Gift-boxed &',80,'READY TO SURPRISE',76)}
+V={
+ 'v1-stop-scrolling':(['oval','gold','box','pearl'],('STOP SCROLLING',100,'if you love Islamic jewellery',56)),
+ 'v2-pov-eid-gift':(['box','gold','oval','pearl'],('POV: She opens',92,'her Eid gift...',84)),
+ 'v3-wear-your-faith':(['gold','oval','box','pearl'],('Wear your faith',92,'EVERY SINGLE DAY',78)),
+}
+for name,(order,hook) in V.items():
+    lines=[hook]+[mid[c] for c in order[1:]]
+    build(order,lines,True,f'{name}.mp4'); print('done',name)
