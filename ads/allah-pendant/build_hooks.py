@@ -29,7 +29,7 @@ def build(order, lines, hookbox, out):
         if i==0 and hookbox:  # dark band behind hook for readability
             dt.append(f"drawbox=x=0:y={y-40}:w=iw:h={z1+z2+110}:color=black@0.45:t=fill:enable='lt(t,3.05)'")
         dt.append(txt(l1,a,b,y,z1,'white')); dt.append(txt(l2,a+0.2,b,y+z1+20,z2,G))
-    dt+= [txt('PERFECT FOR',16.3,20,1420,66,'white'), txt('EID  |  WEDDINGS  |  GIFTS',16.5,20,1510,62,G),
+    dt+= [txt('PERFECT FOR',16.3,20,1420,66,'white'), txt('EID  |  WEDDINGS  |  EVERYDAY',16.5,20,1515,52,G),
           f"drawbox=x=110:y=1640:w=860:h=130:color={G}@0.95:t=fill:enable='gte(t,17.0)'",
           f"drawtext=fontfile={SS}:text='ORDER NOW - DM US':x=(w-text_w)/2:y=1640+(130-text_h)/2:fontsize=60:fontcolor=black:enable='gte(t,17.0)'"]
     fc=';'.join(f)+';'+chain+','+','.join(dt)+'[v];[5:a]atrim=0:20,afade=t=out:st=19:d=1[a]'
@@ -37,12 +37,13 @@ def build(order, lines, hookbox, out):
          '-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',out]
     subprocess.run(cmd,check=True)
 mid={'gold':('Handcrafted',80,'ALLAH PENDANTS',92),'oval':('Every stone sparkles',74,'with faith',84),
-     'pearl':('Elegant Islamic Designs',66,'Gold Finish & Pearl Drop',58),'box':('Gift-boxed &',80,'READY TO SURPRISE',76)}
+     'pearl':('Elegant Islamic Designs',66,'Gold Finish & Pearl Drop',58),'box':('Statement Pendant',80,'MADE TO SHINE',84)}
 V={
+ 'allah-pendant-fb-ad-20s':(['box','gold','oval','pearl'],('THE PENDANT THAT',78,'SPEAKS FROM THE HEART',62)),
  'v1-stop-scrolling':(['oval','gold','box','pearl'],('STOP SCROLLING',100,'if you love Islamic jewellery',56)),
- 'v2-pov-eid-gift':(['box','gold','oval','pearl'],('POV: She opens',92,'her Eid gift...',84)),
+ 'v2-pov-eid-gift':(['box','gold','oval','pearl'],('POV: You found',92,'the perfect Eid pendant',64)),
  'v3-wear-your-faith':(['gold','oval','box','pearl'],('Wear your faith',92,'EVERY SINGLE DAY',78)),
 }
 for name,(order,hook) in V.items():
     lines=[hook]+[mid[c] for c in order[1:]]
-    build(order,lines,True,f'{name}.mp4'); print('done',name)
+    build(order,lines,True,f'out/{name}.mp4'); print('done',name)
