@@ -4,6 +4,7 @@
 **Post ka matter:** 150 feet chori road • 6 Kanal high-rise building aur apartment plots • 1 Kanal aur 2 Kanal commercial plots • Prime location • High investment value • Secure investment • Modern commercial hub • "Better Investments, Bigger Returns" • "Your Vision, Our Commitment"
 
 > **Kaise istemaal karein:**
+>
 > - Har script ~70–85 alfaaz ki hai = aaram ki speed mein ~30 second.
 > - Pehle 3 second (hook) sab se zaroori hain – hook par awaaz tez aur energy high rakhein, saath mein hook ka text screen par bara likhein.
 > - `[Number]` ki jagah apna WhatsApp/call number daalein.
