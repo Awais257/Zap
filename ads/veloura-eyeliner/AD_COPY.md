@@ -49,3 +49,16 @@ Waterproof • Transfer-proof • All-day wear
 - [ ] Add your current offer (e.g. "Buy 1 Get 1" or "Free shipping") to both primary texts if you have one. I couldn't open the site from my environment, so I couldn't confirm price or offers.
 - [ ] Only keep claims your product page supports ("sweat-proof", "sells out", etc.).
 - [ ] In the Ads Manager setup, put the 3 videos, 2 primary texts and 2 headlines into one ad (dynamic creative / flexible format), following your 3:2:2 structure.
+
+---
+
+# Video 2: "Make your eyes POP" (black liner on the waterline)
+Files are in `video2/`. Each hook is a 3s waterline close-up with a white text band that covers the burned-in captions while the hook plays.
+
+| # | File | Hook | Then plays | Angle | Length |
+|---|------|------|-----------|-------|--------|
+| A | `PopHookA_EyeColorPop.mp4` | "ONE SWIPE ON YOUR WATERLINE = ANY EYE COLOUR POPS" over the 1.4–4.1s close-up (voiceover: "black eyeliner is literally the perfect way to make any eye color pop") | original from 4.6s | Desire / transformation | 19.8s |
+| B | `PopHookB_PandaEyes.mp4` | "PANDA EYES BY 2PM? YOU'RE USING THE WRONG LINER" over the 8.2–11s close-up (voiceover: "these are smudge proof, waterproof, literally all the proofs") | full original | Problem callout | 24.4s |
+| C | Original upload | "If you want to make your eyes POP, try black eyeliner" | n/a | Control | 21.7s |
+
+The primary texts and headlines above also work for these videos. Primary Text 2 ("Your eyeliner shouldn't melt before you do") fits Hook B best.
