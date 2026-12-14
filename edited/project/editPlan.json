@@ -1,0 +1,1350 @@
+{
+ "meta": {
+  "slug": "aish1",
+  "title": "Nirvana Botanics 3-step routine",
+  "fps": 30,
+  "durationSec": 79.9,
+  "video": "reels/aish1/master.mp4",
+  "voice": "reels/aish1/voice.wav",
+  "sqStage": "#4B4B4B",
+  "sqCam": "push"
+ },
+ "segments": [
+  {
+   "id": "H0",
+   "start": 0.0,
+   "end": 1.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 0.0,
+     "end": 1.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.07,
+      "srcSec": 77.3,
+      "fit": 0.7
+     }
+    },
+    {
+     "component": "SqHook",
+     "layer": "full",
+     "start": 0.0,
+     "end": 1.6,
+     "props": {
+      "kicker": "only",
+      "title": [
+       "3 STEPS",
+       "for clear skin"
+      ],
+      "hi": "3",
+      "inAt": 0.0,
+      "titleAt": 0.12
+     }
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "start": 1.6,
+   "end": 2.5,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 1.6,
+     "end": 2.5,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.15,
+      "z1": 1.2,
+      "srcSec": 11.0
+     }
+    },
+    {
+     "component": "SqKeyword",
+     "layer": "full",
+     "start": 1.6,
+     "end": 2.5,
+     "props": {
+      "inAt": 1.6500000000000001,
+      "stagger": 0.1,
+      "x": 540,
+      "y": 900,
+      "lines": [
+       {
+        "text": "cleanse",
+        "role": "serif"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "start": 2.5,
+   "end": 3.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 2.5,
+     "end": 3.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.15,
+      "z1": 1.2,
+      "srcSec": 36.0
+     }
+    },
+    {
+     "component": "SqKeyword",
+     "layer": "full",
+     "start": 2.5,
+     "end": 3.4,
+     "props": {
+      "inAt": 2.55,
+      "stagger": 0.1,
+      "x": 540,
+      "y": 900,
+      "lines": [
+       {
+        "text": "repair",
+        "role": "serif"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "start": 3.4,
+   "end": 4.3,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 3.4,
+     "end": 4.3,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.1,
+      "z1": 1.1500000000000001,
+      "srcSec": 56.2
+     }
+    },
+    {
+     "component": "SqKeyword",
+     "layer": "full",
+     "start": 3.4,
+     "end": 4.3,
+     "props": {
+      "inAt": 3.4499999999999997,
+      "stagger": 0.1,
+      "x": 540,
+      "y": 900,
+      "lines": [
+       {
+        "text": "protect",
+        "role": "serif"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "start": 4.3,
+   "end": 5.7,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 4.3,
+     "end": 5.7,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "start": 5.7,
+   "end": 7.2,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 5.7,
+     "end": 7.2,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.15,
+      "z1": 1.2
+     }
+    },
+    {
+     "component": "SqCenterWord",
+     "layer": "full",
+     "start": 5.7,
+     "end": 6.85,
+     "props": {
+      "text": "3 steps",
+      "inAt": 5.85,
+      "size": 230
+     }
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "start": 7.2,
+   "end": 8.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 7.2,
+     "end": 8.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "F4",
+   "start": 8.6,
+   "end": 9.8667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 8.6,
+     "end": 9.867,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.15,
+      "z1": 1.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "start": 9.8667,
+   "end": 11.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "broll",
+     "start": 9.867,
+     "end": 11.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     "transitionIn": {
+      "type": "glitch",
+      "dur": 0.22
+     }
+    },
+    {
+     "component": "SqStepTag",
+     "layer": "full",
+     "start": 9.867,
+     "end": 11.4,
+     "props": {
+      "n": 1,
+      "label": "CLEANSE",
+      "name": "Mandelic Refresh",
+      "inAt": 9.9667
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "start": 11.4,
+   "end": 12.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 11.4,
+     "end": 12.9,
+     "props": {
+      "cx": 0.46,
+      "cy": 0.42,
+      "z0": 1.35,
+      "z1": 1.45
+     }
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "start": 12.9,
+   "end": 15.5,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqChecklist",
+     "layer": "full",
+     "start": 12.9,
+     "end": 15.5,
+     "props": {
+      "title": "// mandelic refresh",
+      "items": [
+       "Mandelic Acid 3%",
+       "Vitamin B3 + B5",
+       "pH balanced"
+      ],
+      "titleAt": 12.95,
+      "firstAt": 13.2,
+      "secondAt": 13.85,
+      "thirdAt": 14.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "start": 15.5,
+   "end": 17.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 15.5,
+     "end": 17.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.45,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "start": 17.0,
+   "end": 18.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 17.0,
+     "end": 18.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.25,
+      "z1": 1.3
+     }
+    },
+    {
+     "component": "SqKeyword",
+     "layer": "full",
+     "start": 17.0,
+     "end": 18.4,
+     "props": {
+      "inAt": 17.15,
+      "stagger": 0.1,
+      "x": 540,
+      "y": 900,
+      "lines": [
+       {
+        "text": "gel cleanser",
+        "role": "serif"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "start": 18.4,
+   "end": 19.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 18.4,
+     "end": 19.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "C7",
+   "start": 19.4,
+   "end": 20.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 19.4,
+     "end": 20.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.62,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "C8",
+   "start": 20.9,
+   "end": 22.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqChipWall",
+     "layer": "full",
+     "start": 20.9,
+     "end": 22.4,
+     "props": {
+      "header": "made for",
+      "items": [
+       "Acne control",
+       "Refined pores",
+       "Brighter skin"
+      ],
+      "headerAt": 20.92,
+      "firstAt": 21.1,
+      "secondAt": 21.45,
+      "thirdAt": 21.8,
+      "fourthAt": 99,
+      "fifthAt": 99,
+      "sixthAt": 99,
+      "seventhAt": 99,
+      "eighthAt": 99
+     }
+    }
+   ]
+  },
+  {
+   "id": "C9",
+   "start": 22.4,
+   "end": 23.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 22.4,
+     "end": 23.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.62,
+      "z0": 1.2,
+      "z1": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "start": 23.9,
+   "end": 25.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 23.9,
+     "end": 25.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    },
+    {
+     "component": "SqCenterWord",
+     "layer": "full",
+     "start": 23.9,
+     "end": 25.05,
+     "props": {
+      "text": "lather",
+      "inAt": 24.05,
+      "size": 240
+     }
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "start": 25.4,
+   "end": 26.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 25.4,
+     "end": 26.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.18,
+      "z1": 1.23
+     }
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "start": 26.9,
+   "end": 28.5333,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 26.9,
+     "end": 28.533,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "start": 28.5333,
+   "end": 30.6333,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 28.533,
+     "end": 30.633,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.12,
+      "z1": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "start": 30.6333,
+   "end": 32.2,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 30.633,
+     "end": 32.2,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "start": 32.2,
+   "end": 33.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 32.2,
+     "end": 33.4,
+     "props": {
+      "cx": 0.46,
+      "cy": 0.42,
+      "z0": 1.3,
+      "z1": 1.36
+     }
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "start": 33.4,
+   "end": 34.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 33.4,
+     "end": 34.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "start": 34.4,
+   "end": 35.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "broll",
+     "start": 34.4,
+     "end": 35.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     "transitionIn": {
+      "type": "glitch",
+      "dur": 0.22
+     }
+    },
+    {
+     "component": "SqStepTag",
+     "layer": "full",
+     "start": 34.4,
+     "end": 35.9,
+     "props": {
+      "n": 2,
+      "label": "REPAIR",
+      "name": "Barrier Boost",
+      "inAt": 34.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 35.9,
+   "end": 37.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 35.9,
+     "end": 37.4,
+     "props": {
+      "cx": 0.45,
+      "cy": 0.55,
+      "z0": 1.4,
+      "z1": 1.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 37.4,
+   "end": 40.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqKinetic",
+     "layer": "full",
+     "start": 37.4,
+     "end": 40.0,
+     "props": {
+      "lines": [
+       {
+        "text": "Ceramides",
+        "at": 37.55,
+        "size": 130
+       },
+       {
+        "text": "Peptides",
+        "at": 38.15,
+        "size": 130
+       },
+       {
+        "text": "Cica",
+        "at": 38.75,
+        "size": 130
+       },
+       {
+        "text": "skin barrier repair serum",
+        "at": 39.3,
+        "size": 70,
+        "role": "serif"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 40.0,
+   "end": 41.0667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 40.0,
+     "end": 41.067,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 41.0667,
+   "end": 42.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 41.067,
+     "end": 42.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.4,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 42.6,
+   "end": 44.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 42.6,
+     "end": 44.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.35,
+      "z0": 1.28,
+      "z1": 1.36
+     }
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 44.0,
+   "end": 44.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 44.0,
+     "end": 44.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.42,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 44.9,
+   "end": 46.6667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 44.9,
+     "end": 46.667,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 46.6667,
+   "end": 48.2,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 46.667,
+     "end": 48.2,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.2,
+      "z1": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 48.2,
+   "end": 49.7,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 48.2,
+     "end": 49.7,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    },
+    {
+     "component": "SqCenterWord",
+     "layer": "full",
+     "start": 48.2,
+     "end": 49.35,
+     "props": {
+      "text": "barrier",
+      "inAt": 48.35,
+      "size": 220
+     }
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 49.7,
+   "end": 51.2,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 49.7,
+     "end": 51.2,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.18,
+      "z1": 1.23
+     }
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 51.2,
+   "end": 52.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 51.2,
+     "end": 52.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 52.6,
+   "end": 54.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 52.6,
+     "end": 54.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.25,
+      "z1": 1.3
+     }
+    },
+    {
+     "component": "SqKeyword",
+     "layer": "full",
+     "start": 52.6,
+     "end": 54.0,
+     "props": {
+      "inAt": 52.72,
+      "stagger": 0.1,
+      "x": 540,
+      "y": 900,
+      "lines": [
+       {
+        "text": "Barrier Boost",
+        "role": "serif"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 54.0,
+   "end": 55.0667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 54.0,
+     "end": 55.067,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "start": 55.0667,
+   "end": 56.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "broll",
+     "start": 55.067,
+     "end": 56.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     "transitionIn": {
+      "type": "glitch",
+      "dur": 0.22
+     }
+    },
+    {
+     "component": "SqStepTag",
+     "layer": "full",
+     "start": 55.067,
+     "end": 56.6,
+     "props": {
+      "n": 3,
+      "label": "PROTECT",
+      "name": "Sunslay SPF 50",
+      "inAt": 55.1667
+     }
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "start": 56.6,
+   "end": 58.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 56.6,
+     "end": 58.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.45,
+      "z0": 1.4,
+      "z1": 1.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "start": 58.0,
+   "end": 60.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqSpec",
+     "layer": "full",
+     "start": 58.0,
+     "end": 60.4,
+     "props": {
+      "label": "Sunslay sunscreen",
+      "unit": "SPF",
+      "value": 50,
+      "countAt": 58.15,
+      "stopAt": 58.95,
+      "chips": [
+       "PA+++",
+       "UVA",
+       "UVB"
+      ],
+      "chipsAt": 59.15,
+      "sub": "lightweight sunscreen fluid",
+      "subAt": 59.65
+     }
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "start": 60.4,
+   "end": 61.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 60.4,
+     "end": 61.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.45,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "start": 61.9,
+   "end": 63.6667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 61.9,
+     "end": 63.667,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.45,
+      "z0": 1.2,
+      "z1": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "P6",
+   "start": 63.6667,
+   "end": 64.5667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 63.667,
+     "end": 64.567,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.2,
+      "z1": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "P7",
+   "start": 64.5667,
+   "end": 66.1,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 64.567,
+     "end": 66.1,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.58,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    },
+    {
+     "component": "SqKeyword",
+     "layer": "full",
+     "start": 64.567,
+     "end": 66.1,
+     "props": {
+      "inAt": 64.6867,
+      "stagger": 0.1,
+      "x": 540,
+      "y": 930,
+      "lines": [
+       {
+        "text": "lightweight fluid",
+        "role": "serif"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "P8",
+   "start": 66.1,
+   "end": 69.0333,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqBubbles",
+     "layer": "full",
+     "start": 66.1,
+     "end": 69.033,
+     "props": {
+      "header": "with",
+      "headerAt": 66.12,
+      "items": [
+       "Ceramides",
+       "Centella",
+       "Glutathione"
+      ],
+      "firstAt": 66.4,
+      "secondAt": 66.95,
+      "thirdAt": 67.5,
+      "footer": "for all skin types",
+      "footerAt": 68.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "P9",
+   "start": 69.0333,
+   "end": 70.5,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 69.033,
+     "end": 70.5,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "start": 70.5,
+   "end": 72.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 70.5,
+     "end": 72.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.2,
+      "z1": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "start": 72.0,
+   "end": 73.1667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 72.0,
+     "end": 73.167,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "start": 73.1667,
+   "end": 74.7,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 73.167,
+     "end": 74.7,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.2,
+      "z1": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "start": 74.7,
+   "end": 76.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 74.7,
+     "end": 76.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    },
+    {
+     "component": "SqCenterWord",
+     "layer": "full",
+     "start": 74.7,
+     "end": 75.85,
+     "props": {
+      "text": "invisible",
+      "inAt": 74.85,
+      "size": 185
+     }
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "start": 76.0,
+   "end": 79.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "broll",
+     "start": 76.0,
+     "end": 79.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.0,
+      "z1": 1.06,
+      "srcSec": 77.0,
+      "rate": 0.74,
+      "fit": 0.72
+     },
+     "transitionIn": {
+      "type": "glitch",
+      "dur": 0.22
+     }
+    },
+    {
+     "component": "SqCoupon",
+     "layer": "full",
+     "start": 76.0,
+     "end": 79.9,
+     "props": {
+      "kicker": "USE MY CODE",
+      "code": "AISH05",
+      "sub": "for extra discount",
+      "inAt": 76.15,
+      "codeAt": 76.55,
+      "subAt": 77.0,
+      "brand": "NIRVANA BOTANICS"
+     }
+    }
+   ]
+  }
+ ]
+}
