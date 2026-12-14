@@ -1,0 +1,2189 @@
+{
+ "meta": {
+  "slug": "aish3",
+  "title": "Nirvana Botanics 3-step routine (reference style)",
+  "fps": 30,
+  "durationSec": 79.9,
+  "video": "reels/aish3/master.mp4",
+  "voice": "reels/aish3/voice.wav",
+  "sqStage": "#4B4B4B",
+  "sqCam": "none",
+  "sqFull": true
+ },
+ "segments": [
+  {
+   "id": "H0",
+   "start": 0.0,
+   "end": 1.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 0.0,
+     "end": 1.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.0,
+      "z1": 1.06,
+      "srcSec": 77.3
+     }
+    },
+    {
+     "component": "RfHook",
+     "layer": "full",
+     "start": 0.0,
+     "end": 1.6,
+     "props": {
+      "text": "my 3-step routine\nfor clear skin\nNirvana Botanics",
+      "inAt": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "start": 1.6,
+   "end": 2.5,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 1.6,
+     "end": 2.5,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.1,
+      "z1": 1.18,
+      "srcSec": 11.0
+     }
+    },
+    {
+     "component": "RfHook",
+     "layer": "full",
+     "start": 1.6,
+     "end": 2.5,
+     "props": {
+      "text": "my 3-step routine\nfor clear skin\nNirvana Botanics",
+      "inAt": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "start": 2.5,
+   "end": 3.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 2.5,
+     "end": 3.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.1,
+      "z1": 1.18,
+      "srcSec": 36.0
+     }
+    },
+    {
+     "component": "RfHook",
+     "layer": "full",
+     "start": 2.5,
+     "end": 3.4,
+     "props": {
+      "text": "my 3-step routine\nfor clear skin\nNirvana Botanics",
+      "inAt": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "start": 3.4,
+   "end": 4.3,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 3.4,
+     "end": 4.3,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.05,
+      "z1": 1.12,
+      "srcSec": 56.2
+     }
+    },
+    {
+     "component": "RfHook",
+     "layer": "full",
+     "start": 3.4,
+     "end": 4.3,
+     "props": {
+      "text": "my 3-step routine\nfor clear skin\nNirvana Botanics",
+      "inAt": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "start": 4.3,
+   "end": 5.7,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 4.3,
+     "end": 5.7,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 4.5,
+     "end": 5.7,
+     "props": {
+      "text": "cleanse → repair → protect",
+      "inAt": 4.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "start": 5.7,
+   "end": 7.2,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 5.7,
+     "end": 7.2,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 5.7,
+     "end": 7.2,
+     "props": {
+      "text": "cleanse → repair → protect",
+      "inAt": 4.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "start": 7.2,
+   "end": 8.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 7.2,
+     "end": 8.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 7.2,
+     "end": 8.6,
+     "props": {
+      "text": "cleanse → repair → protect",
+      "inAt": 4.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "F4",
+   "start": 8.6,
+   "end": 9.8667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 8.6,
+     "end": 9.867,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 8.6,
+     "end": 9.8,
+     "props": {
+      "text": "cleanse → repair → protect",
+      "inAt": 4.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "start": 9.8667,
+   "end": 11.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 9.867,
+     "end": 11.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 9.867,
+     "end": 11.4,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 11.0,
+     "end": 11.4,
+     "props": {
+      "text": "mandelic acid 3% + vitamin B3 & B5",
+      "inAt": 11.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "start": 11.4,
+   "end": 12.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 11.4,
+     "end": 12.9,
+     "props": {
+      "cx": 0.46,
+      "cy": 0.42,
+      "z0": 1.0,
+      "z1": 1.45,
+      "zDur": 0.7
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 11.4,
+     "end": 12.9,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 11.4,
+     "end": 12.9,
+     "props": {
+      "text": "mandelic acid 3% + vitamin B3 & B5",
+      "inAt": 11.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "start": 12.9,
+   "end": 14.1333,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 12.9,
+     "end": 14.133,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 12.9,
+     "end": 14.133,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 12.9,
+     "end": 14.133,
+     "props": {
+      "text": "mandelic acid 3% + vitamin B3 & B5",
+      "inAt": 11.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "start": 14.1333,
+   "end": 15.5,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 14.133,
+     "end": 15.5,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.45,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 14.133,
+     "end": 15.5,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 14.133,
+     "end": 15.5,
+     "props": {
+      "text": "mandelic acid 3% + vitamin B3 & B5",
+      "inAt": 11.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "start": 15.5,
+   "end": 17.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 15.5,
+     "end": 17.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.45,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 15.5,
+     "end": 17.0,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 15.5,
+     "end": 17.0,
+     "props": {
+      "text": "mandelic acid 3% + vitamin B3 & B5",
+      "inAt": 11.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "start": 17.0,
+   "end": 18.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 17.0,
+     "end": 18.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.18,
+      "z1": 1.28
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 17.0,
+     "end": 18.4,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 17.2,
+     "end": 18.4,
+     "props": {
+      "text": "gel cleanser\npH balanced",
+      "inAt": 17.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C7",
+   "start": 18.4,
+   "end": 19.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 18.4,
+     "end": 19.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 18.4,
+     "end": 19.4,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 18.4,
+     "end": 19.4,
+     "props": {
+      "text": "gel cleanser\npH balanced",
+      "inAt": 17.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C8",
+   "start": 19.4,
+   "end": 20.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 19.4,
+     "end": 20.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.62,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 19.4,
+     "end": 20.9,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 19.4,
+     "end": 20.9,
+     "props": {
+      "text": "gel cleanser\npH balanced",
+      "inAt": 17.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C9",
+   "start": 20.9,
+   "end": 22.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 20.9,
+     "end": 22.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.62,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 20.9,
+     "end": 22.4,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 20.9,
+     "end": 22.4,
+     "props": {
+      "text": "gel cleanser\npH balanced",
+      "inAt": 17.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "start": 22.4,
+   "end": 23.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 22.4,
+     "end": 23.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.62,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 22.4,
+     "end": 23.9,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 22.4,
+     "end": 23.0,
+     "props": {
+      "text": "gel cleanser\npH balanced",
+      "inAt": 17.2
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 23.2,
+     "end": 23.9,
+     "props": {
+      "text": "made for acne control\nrefined pores, brighter skin",
+      "inAt": 23.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "start": 23.9,
+   "end": 25.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 23.9,
+     "end": 25.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 23.9,
+     "end": 25.4,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 23.9,
+     "end": 25.4,
+     "props": {
+      "text": "made for acne control\nrefined pores, brighter skin",
+      "inAt": 23.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "start": 25.4,
+   "end": 26.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 25.4,
+     "end": 26.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 25.4,
+     "end": 26.9,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 25.4,
+     "end": 26.9,
+     "props": {
+      "text": "made for acne control\nrefined pores, brighter skin",
+      "inAt": 23.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "start": 26.9,
+   "end": 28.5333,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 26.9,
+     "end": 28.533,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 26.9,
+     "end": 28.533,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 26.9,
+     "end": 28.533,
+     "props": {
+      "text": "made for acne control\nrefined pores, brighter skin",
+      "inAt": 23.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "start": 28.5333,
+   "end": 30.6333,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 28.533,
+     "end": 30.633,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.0999999999999999,
+      "z1": 1.2
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 28.533,
+     "end": 30.633,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 28.533,
+     "end": 30.633,
+     "props": {
+      "text": "made for acne control\nrefined pores, brighter skin",
+      "inAt": 23.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "start": 30.6333,
+   "end": 32.2,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 30.633,
+     "end": 32.2,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 30.633,
+     "end": 32.2,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 30.633,
+     "end": 32.2,
+     "props": {
+      "text": "made for acne control\nrefined pores, brighter skin",
+      "inAt": 23.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "start": 32.2,
+   "end": 33.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 32.2,
+     "end": 33.4,
+     "props": {
+      "cx": 0.46,
+      "cy": 0.42,
+      "z0": 1.0,
+      "z1": 1.35,
+      "zDur": 0.7
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 32.2,
+     "end": 33.4,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 32.2,
+     "end": 33.4,
+     "props": {
+      "text": "made for acne control\nrefined pores, brighter skin",
+      "inAt": 23.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "start": 33.4,
+   "end": 34.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 33.4,
+     "end": 34.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 33.4,
+     "end": 34.4,
+     "props": {
+      "text": "Mandelic Refresh",
+      "inAt": 9.897
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 33.4,
+     "end": 34.3,
+     "props": {
+      "text": "made for acne control\nrefined pores, brighter skin",
+      "inAt": 23.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "start": 34.4,
+   "end": 35.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 34.4,
+     "end": 35.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 34.4,
+     "end": 35.9,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 35.2,
+     "end": 35.9,
+     "props": {
+      "text": "ceramides + peptides + cica",
+      "inAt": 35.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 35.9,
+   "end": 37.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 35.9,
+     "end": 37.4,
+     "props": {
+      "cx": 0.45,
+      "cy": 0.55,
+      "z0": 1.0,
+      "z1": 1.5,
+      "zDur": 0.7
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 35.9,
+     "end": 37.4,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 35.9,
+     "end": 37.4,
+     "props": {
+      "text": "ceramides + peptides + cica",
+      "inAt": 35.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 37.4,
+   "end": 39.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 37.4,
+     "end": 39.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 37.4,
+     "end": 39.0,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 37.4,
+     "end": 39.0,
+     "props": {
+      "text": "ceramides + peptides + cica",
+      "inAt": 35.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 39.0,
+   "end": 41.0667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 39.0,
+     "end": 41.067,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 39.0,
+     "end": 41.067,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 39.0,
+     "end": 41.0,
+     "props": {
+      "text": "ceramides + peptides + cica",
+      "inAt": 35.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 41.0667,
+   "end": 42.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 41.067,
+     "end": 42.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.4,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 41.067,
+     "end": 42.6,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 41.2,
+     "end": 42.6,
+     "props": {
+      "text": "skin barrier strengthening\n& repairing serum",
+      "inAt": 41.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 42.6,
+   "end": 44.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 42.6,
+     "end": 44.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.35,
+      "z0": 1.0,
+      "z1": 1.32,
+      "zDur": 0.7
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 42.6,
+     "end": 44.0,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 42.6,
+     "end": 44.0,
+     "props": {
+      "text": "skin barrier strengthening\n& repairing serum",
+      "inAt": 41.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 44.0,
+   "end": 44.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 44.0,
+     "end": 44.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.42,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 44.0,
+     "end": 44.9,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 44.0,
+     "end": 44.9,
+     "props": {
+      "text": "skin barrier strengthening\n& repairing serum",
+      "inAt": 41.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 44.9,
+   "end": 46.6667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 44.9,
+     "end": 46.667,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 44.9,
+     "end": 46.667,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 44.9,
+     "end": 46.667,
+     "props": {
+      "text": "skin barrier strengthening\n& repairing serum",
+      "inAt": 41.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 46.6667,
+   "end": 48.2,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 46.667,
+     "end": 48.2,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 46.667,
+     "end": 48.2,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 46.667,
+     "end": 48.0,
+     "props": {
+      "text": "skin barrier strengthening\n& repairing serum",
+      "inAt": 41.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 48.2,
+   "end": 49.7,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 48.2,
+     "end": 49.7,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 48.2,
+     "end": 49.7,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 48.2,
+     "end": 49.7,
+     "props": {
+      "text": "step 2: Barrier Boost",
+      "inAt": 48.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 49.7,
+   "end": 51.2,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 49.7,
+     "end": 51.2,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 49.7,
+     "end": 51.2,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 49.7,
+     "end": 51.2,
+     "props": {
+      "text": "step 2: Barrier Boost",
+      "inAt": 48.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 51.2,
+   "end": 52.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 51.2,
+     "end": 52.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 51.2,
+     "end": 52.6,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 51.2,
+     "end": 52.6,
+     "props": {
+      "text": "step 2: Barrier Boost",
+      "inAt": 48.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 52.6,
+   "end": 54.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 52.6,
+     "end": 54.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.6,
+      "z0": 1.15,
+      "z1": 1.25
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 52.6,
+     "end": 54.0,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 52.6,
+     "end": 54.0,
+     "props": {
+      "text": "step 2: Barrier Boost",
+      "inAt": 48.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 54.0,
+   "end": 55.0667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 54.0,
+     "end": 55.067,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 54.0,
+     "end": 55.067,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 54.0,
+     "end": 55.0,
+     "props": {
+      "text": "step 2: Barrier Boost",
+      "inAt": 48.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "start": 55.0667,
+   "end": 56.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 55.067,
+     "end": 56.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 55.067,
+     "end": 56.6,
+     "props": {
+      "text": "Barrier Boost serum",
+      "inAt": 34.43
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 55.067,
+     "end": 56.6,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 55.9,
+     "end": 56.6,
+     "props": {
+      "text": "SPF 50 PA+++\nUVA + UVB protection",
+      "inAt": 55.9
+     }
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "start": 56.6,
+   "end": 58.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 56.6,
+     "end": 58.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.45,
+      "z0": 1.0,
+      "z1": 1.5,
+      "zDur": 0.7
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 56.6,
+     "end": 58.0,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 56.6,
+     "end": 58.0,
+     "props": {
+      "text": "SPF 50 PA+++\nUVA + UVB protection",
+      "inAt": 55.9
+     }
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "start": 58.0,
+   "end": 59.2,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 58.0,
+     "end": 59.2,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 58.0,
+     "end": 59.2,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 58.0,
+     "end": 59.2,
+     "props": {
+      "text": "SPF 50 PA+++\nUVA + UVB protection",
+      "inAt": 55.9
+     }
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "start": 59.2,
+   "end": 60.4,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 59.2,
+     "end": 60.4,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 59.2,
+     "end": 60.4,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 59.2,
+     "end": 60.4,
+     "props": {
+      "text": "SPF 50 PA+++\nUVA + UVB protection",
+      "inAt": 55.9
+     }
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "start": 60.4,
+   "end": 61.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 60.4,
+     "end": 61.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.45,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 60.4,
+     "end": 61.9,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 60.4,
+     "end": 61.5,
+     "props": {
+      "text": "SPF 50 PA+++\nUVA + UVB protection",
+      "inAt": 55.9
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 61.7,
+     "end": 61.9,
+     "props": {
+      "text": "lightweight sunscreen fluid\nceramides, centella, glutathione",
+      "inAt": 61.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P6",
+   "start": 61.9,
+   "end": 63.6667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 61.9,
+     "end": 63.667,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.45,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 61.9,
+     "end": 63.667,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 61.9,
+     "end": 63.667,
+     "props": {
+      "text": "lightweight sunscreen fluid\nceramides, centella, glutathione",
+      "inAt": 61.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P7",
+   "start": 63.6667,
+   "end": 64.5667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 63.667,
+     "end": 64.567,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.15,
+      "z1": 1.25
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 63.667,
+     "end": 64.567,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 63.667,
+     "end": 64.567,
+     "props": {
+      "text": "lightweight sunscreen fluid\nceramides, centella, glutathione",
+      "inAt": 61.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P8",
+   "start": 64.5667,
+   "end": 66.1,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 64.567,
+     "end": 66.1,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.58,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 64.567,
+     "end": 66.1,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 64.567,
+     "end": 66.1,
+     "props": {
+      "text": "lightweight sunscreen fluid\nceramides, centella, glutathione",
+      "inAt": 61.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P9",
+   "start": 66.1,
+   "end": 67.6,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 66.1,
+     "end": 67.6,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.58,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 66.1,
+     "end": 67.6,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 66.1,
+     "end": 67.6,
+     "props": {
+      "text": "lightweight sunscreen fluid\nceramides, centella, glutathione",
+      "inAt": 61.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "start": 67.6,
+   "end": 69.0333,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 67.6,
+     "end": 69.033,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.58,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 67.6,
+     "end": 69.033,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 67.6,
+     "end": 68.5,
+     "props": {
+      "text": "lightweight sunscreen fluid\nceramides, centella, glutathione",
+      "inAt": 61.7
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 68.7,
+     "end": 69.033,
+     "props": {
+      "text": "invisible shield technology\nfor all skin types",
+      "inAt": 68.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "start": 69.0333,
+   "end": 70.5,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 69.033,
+     "end": 70.5,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 69.033,
+     "end": 70.5,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 69.033,
+     "end": 70.5,
+     "props": {
+      "text": "invisible shield technology\nfor all skin types",
+      "inAt": 68.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "start": 70.5,
+   "end": 72.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 70.5,
+     "end": 72.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 70.5,
+     "end": 72.0,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 70.5,
+     "end": 72.0,
+     "props": {
+      "text": "invisible shield technology\nfor all skin types",
+      "inAt": 68.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "start": 72.0,
+   "end": 73.1667,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 72.0,
+     "end": 73.167,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 72.0,
+     "end": 73.167,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 72.0,
+     "end": 73.167,
+     "props": {
+      "text": "invisible shield technology\nfor all skin types",
+      "inAt": 68.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P14",
+   "start": 73.1667,
+   "end": 74.7,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 73.167,
+     "end": 74.7,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.1199999999999999,
+      "z1": 1.22
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 73.167,
+     "end": 74.7,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 73.167,
+     "end": 74.7,
+     "props": {
+      "text": "invisible shield technology\nfor all skin types",
+      "inAt": 68.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "P15",
+   "start": 74.7,
+   "end": 76.0,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 74.7,
+     "end": 76.0,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.55,
+      "z0": 1.08,
+      "z1": 1.0
+     }
+    },
+    {
+     "component": "RfTitle",
+     "layer": "full",
+     "start": 74.7,
+     "end": 76.0,
+     "props": {
+      "text": "Sunslay SPF 50",
+      "inAt": 55.097
+     }
+    },
+    {
+     "component": "RfCaption",
+     "layer": "full",
+     "start": 74.7,
+     "end": 75.95,
+     "props": {
+      "text": "invisible shield technology\nfor all skin types",
+      "inAt": 68.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "start": 76.0,
+   "end": 79.9,
+   "spokenText": "",
+   "overlays": [
+    {
+     "component": "SqClip",
+     "layer": "full",
+     "start": 76.0,
+     "end": 79.9,
+     "props": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "z0": 1.0,
+      "z1": 1.08,
+      "srcSec": 77.0,
+      "rate": 0.74
+     }
+    },
+    {
+     "component": "RfEndCard",
+     "layer": "full",
+     "start": 76.0,
+     "end": 79.9,
+     "props": {
+      "inAt": 76.15,
+      "lines": [
+       {
+        "text": "use my code",
+        "size": 96
+       },
+       {
+        "text": "AISH05",
+        "size": 190
+       },
+       {
+        "text": "for extra discount",
+        "size": 86
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
