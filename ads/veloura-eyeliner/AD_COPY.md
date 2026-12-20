@@ -62,3 +62,16 @@ Files are in `video2/`. Each hook is a 3s waterline close-up with a white text b
 | C | Original upload | "If you want to make your eyes POP, try black eyeliner" | n/a | Control | 21.7s |
 
 The primary texts and headlines above also work for these videos. Primary Text 2 ("Your eyeliner shouldn't melt before you do") fits Hook B best.
+
+---
+
+# "Look tired in every photo?" hook on 3 creator clips
+Files are in `tired-hook/`. Each clip opens with a white band: "LOOK TIRED IN EVERY PHOTO? / IT'S YOUR LINER." It stays up until the clip's own opening text has ended, so the two never show together. After that the clip plays unchanged, including its own end card.
+
+| File | Clip | Band position | Band shown | Length |
+|------|------|---------------|-----------|--------|
+| `TiredHook_Plum.mp4` | Plum on the waterline, blue eyes | Top (covers "Your eyes look tired in every photo? Line your waterline in plum.") | 0–3.5s | 40.1s |
+| `TiredHook_Kajal.mp4` | "Waterproof kajal every desi needs" | Lower middle, above the subtitle | 0–3s | 16.5s |
+| `TiredHook_Eyemaxxing.mp4` | "Eyemaxxing hack", plum-mauve | Top (covers "Eyemaxxing hack") | 0–4.2s | 38.1s |
+
+These three can run as the 3 creatives of a 3:2:2 ad set for this angle.
