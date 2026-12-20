@@ -75,3 +75,4 @@ Files are in `tired-hook/`. Each clip opens with a white band: "LOOK TIRED IN EV
 | `TiredHook_Eyemaxxing.mp4` | "Eyemaxxing hack", plum-mauve | Top (covers "Eyemaxxing hack") | 0–4.2s | 38.1s |
 
 These three can run as the 3 creatives of a 3:2:2 ad set for this angle.
+| `TiredHook_LightEyes.mp4` | Plum on light eyes, one-eye-covered comparison | Top (covers "POV: You finally found the shade that makes your eyes pop") | 0–4.3s | 27.9s |
