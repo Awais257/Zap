@@ -1,0 +1,79 @@
+/* Hadi Lines: green and white theme (colours taken from the logo)
+   Paste into: Appearance > Customize > Additional CSS
+   To undo: delete everything between START and END. */
+/* START hadilines green-white */
+:root {
+	--hl-black: #ffffff;
+	--hl-charcoal: #f1f7f3;
+	--hl-surface: #ffffff;
+	--hl-surface-2: #ffffff;
+	--hl-gold: #006633;
+	--hl-gold-light: #0a7d43;
+	--hl-gold-deep: #006633;
+	--hl-gold-10: rgba(0, 102, 51, 0.08);
+	--hl-gold-20: rgba(0, 102, 51, 0.2);
+	--hl-gold-40: rgba(0, 102, 51, 0.4);
+	--hl-white: #17251d;
+	--hl-grey: #3f4d45;
+	--hl-muted: #4d5b53;
+	--hl-dim: #5f6d65;
+	--hl-border: rgba(0, 102, 51, 0.18);
+	--hl-light-bg: #f1f7f3;
+	--hl-shadow: 0 10px 30px rgba(0, 60, 30, 0.1);
+	--hl-shadow-gold: 0 18px 40px rgba(0, 102, 51, 0.18);
+}
+
+/* Areas that stay dark: green bars, and text on top of photos */
+.hl-header, .hl-mobile-menu, .hl-footer, .hl-hero, .hl-banner--image,
+.hl-phero:not(.hl-phero--plain), .hl-videos__info, .hl-card__stat {
+	--hl-white: #ffffff;
+	--hl-grey: #e4f0e8;
+	--hl-muted: #d5e6db;
+	--hl-dim: #c3d9cb;
+	--hl-gold: #c6e07a;
+	--hl-gold-light: #e2f0b8;
+	--hl-gold-10: rgba(255, 255, 255, 0.1);
+	--hl-gold-20: rgba(255, 255, 255, 0.22);
+	--hl-gold-40: rgba(255, 255, 255, 0.4);
+	--hl-black: #00401f;
+	--hl-charcoal: #00552a;
+	--hl-gradient-gold: linear-gradient(135deg, #a7cc48, #d9eaa6);
+}
+
+/* Header and menus */
+.hl-header { background: #006633; border-bottom-color: rgba(255, 255, 255, 0.15); }
+.hl-logo__img, .hl-logo:hover .hl-logo__img { filter: none; }
+.hl-menu a:hover, .hl-menu .current-menu-item > a, .hl-menu .current_page_item > a {
+	background: rgba(255, 255, 255, 0.1);
+	border-color: rgba(255, 255, 255, 0.3);
+}
+.hl-menu .sub-menu, .hl-mobile-menu { background: #00552a; }
+.hl-mobile-menu__list .sub-menu { background: rgba(255, 255, 255, 0.06); }
+.hl-live, .hl-live:hover { color: #ffffff; }
+
+/* Hero, footer */
+.hl-hero--empty { background: linear-gradient(135deg, #006633, #00401f); }
+.hl-footer { background: #006633; border-top-color: #00552a; }
+.hl-footer__bottom { border-top-color: rgba(255, 255, 255, 0.18); }
+
+/* Light sections */
+.hl-banner:not(.hl-banner--image), .hl-phero--plain, .hl-videos, .hl-cta, .hl-specs, .hl-location {
+	background: #f1f7f3;
+}
+.hl-card { box-shadow: var(--hl-shadow); }
+.hl-card__visual img { filter: none; }
+.hl-videos__item:hover, .hl-videos__item.is-active { background: #ffffff; }
+.hl-tour, .hl-cta-block { background: #f1f7f3; }
+.hl-table th, .hl-table td { border-bottom-color: var(--hl-border); }
+.hl-table tbody tr:nth-child(even) { background: #f7fbf8; }
+.hl-logo-row img { filter: grayscale(1); }
+
+/* Buttons and badges: white on green */
+.hl-pill { background: #006633; color: #ffffff; }
+.hl-btn--dark { background: #006633; color: #ffffff; }
+.hl-btn--dark:hover { background: #00552a; color: #ffffff; opacity: 1; }
+.hl-btn--gold, .wp-block-button.hl-btn-gold .wp-block-button__link,
+.hl-btn--gold:hover, .wp-block-button.hl-btn-gold .wp-block-button__link:hover,
+.hl-btn--outline:hover, .hl-play { box-shadow: 0 6px 18px rgba(0, 102, 51, 0.25); }
+.hl-upload:hover { background: #f1f7f3; }
+/* END hadilines green-white */
